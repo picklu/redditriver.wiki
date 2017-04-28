@@ -1,9 +1,9 @@
 # Refactoring Peteris Krumin's redditriver
 ---
 ## How it works
-`python run.py [port]` - runs the web.py app at port 8080 if port is not provided.
-`python bin/update_stories.py` collects stories from https://www.reddit.com and update the stories table.
-`python bin/update_stories.py` collects subreddits from https://www.reddit.com/reddits and update the subreddits table.
+* `python run.py [port]` - runs the web.py app at port 8080 if port is not provided.
+* `python bin/update_stories.py` collects stories from https://www.reddit.com and update the stories table.
+* `python bin/update_stories.py` collects subreddits from https://www.reddit.com/reddits and update the subreddits table.
 
 ## This directory contains:
       * requirements.txt
