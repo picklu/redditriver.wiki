@@ -1,15 +1,15 @@
 # Refactoring Peteris Krumin's redditriver
-
+---
 ## How it works
       * `python run.py [port]` - runs the web.py app at port 8080 if port is not provided.
       * `python bin/update_stories.py` collects stories from https://www.reddit.com and update the stories table.
       * `python bin/update_stories.py` collects subreddits from https://www.reddit.com/reddits and update the subreddits table.
 
-## This directory contains:
-###./ * requirements.txt
+##This directory contains:
+###   * requirements.txt
       * run.py
 
-###./bin 
+###bin 
       - python modules and executables for retrieving reddit stories,
       subreddits, finding mobile versions of web pages, and updating
       the retrieved data in the database
@@ -21,7 +21,7 @@
       *     update_stories.py - updates stories in the database
       *     update_subreddits.py - updates subreddits in the database
 
-###./config 
+###config 
       - configuration files of redditriver.com website, tools and
       autodiscovery.py program
 
@@ -30,7 +30,7 @@
             bin/update_subreddits.py, bin/autodiscovery.py, and 
             web/redditriver.py
 
-###./db 
+###db 
       - example sqlite database with subreddits and around 50 stories for each subreddit, 
       and database schema file.
 
@@ -38,7 +38,7 @@
             26 records in subreddits table
       *     db.schema.txt - database sql shema
 
-###./html.examples 
+###html.examples 
       - contains html page fragments of stories, scores, subreddits and next 
       pages of reddit.com. these were used for programming data extractors
       bin/update_stories.py and bin/update_subreddits.py
@@ -52,11 +52,11 @@
       *     subreddit.entry.new.single.html - new html code of a single subreddit entry at https://www.reddit.com/reddits
       *     subreddit.next.page.html - html code of next page <a> link
 
-###./locks 
+###locks 
       - directory containing lock files, used by bin/update_stories.py and
         bin/update_subreddits.py
 
-###./app 
+###app 
       - the redditriver.com python website/application!!!
       *     redditriver.py - application using web.py to serve the contents of the
                        website
@@ -66,7 +66,6 @@
                website logo, my photo with reddit t-shirt and css stylesheet.
 
       *./templates - templates used by redditriver.py. these get rendered by cheetah's
-            template -----------------------------------------------------------------------------
-engine!
+            templateengine!
 
-Subrata Sarker, 2017
+##Subrata Sarker, 2017
