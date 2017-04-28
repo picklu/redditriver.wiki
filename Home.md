@@ -43,14 +43,14 @@
       pages of reddit.com. these were used for programming data extractors
       bin/update_stories.py and bin/update_subreddits.py
               
-      *     score.html - html code of https://www.reddit.com/info/reddit_id/details
-      *     story.html - html code of a single story on reddit front page or any subreddit.
-      *     story.new.html - new html code of reddit front page or any subreddit.
-      *     story.new.single.html - new html code of a single story on reddit front page or any subreddit.
-      *     subreddit.entry.html - html code of a subreddit entry at https://www.reddit.com/reddits
-      *     subreddit.entry.new.html - new html code of a subreddit entry at https://www.reddit.com/reddits
-      *     subreddit.entry.new.single.html - new html code of a single subreddit entry at https://www.reddit.com/reddits
-      *     subreddit.next.page.html - html code of next page <a> link
+*       score.html - html code of https://www.reddit.com/info/reddit_id/details
+*       story.html - html code of a single story on reddit front page or any subreddit.
+*       story.new.html - new html code of reddit front page or any subreddit.
+*       story.new.single.html - new html code of a single story on reddit front page or any subreddit.
+*       subreddit.entry.html - html code of a subreddit entry at https://www.reddit.com/reddits
+*       subreddit.entry.new.html - new html code of a subreddit entry at https://www.reddit.com/reddits
+*       subreddit.entry.new.single.html - new html code of a single subreddit entry at https://www.reddit.com/reddits
+*       subreddit.next.page.html - html code of next page <a> link
 
 ## locks 
       - directory containing lock files, used by bin/update_stories.py and
