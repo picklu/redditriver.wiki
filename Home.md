@@ -1,13 +1,11 @@
 # Refactoring Peteris Krumin's redditriver
 
 ## How it works
-     * python run.py [port] - runs the web.py app at port 8080 if port is not provided.
-     * python bin/update_stories.py collects stories from https://www.reddit.com and update the stories table.
-     * python bin/update_stories.py collects subreddits from https://www.reddit.com/reddits and update the 
-     subreddits table.
+      * `python run.py [port]` - runs the web.py app at port 8080 if port is not provided.
+      * `python bin/update_stories.py` collects stories from https://www.reddit.com and update the stories table.
+      * `python bin/update_stories.py` collects subreddits from https://www.reddit.com/reddits and update the subreddits table.
 
 ## This directory contains:
-------------------------
 ###./ * requirements.txt
       * run.py
 
@@ -68,7 +66,7 @@
                website logo, my photo with reddit t-shirt and css stylesheet.
 
       *./templates - templates used by redditriver.py. these get rendered by cheetah's
-            template engine!
------------------------------------------------------------------------------
+            template -----------------------------------------------------------------------------
+engine!
 
 Subrata Sarker, 2017
