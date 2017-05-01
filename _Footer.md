@@ -1,1 +1,1 @@
-@copy;Subrata Sarker 2017
+Subrata Sarker 2017
