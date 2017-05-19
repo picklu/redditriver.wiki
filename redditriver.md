@@ -68,4 +68,4 @@
       *./templates - templates used by redditriver.py. these get rendered by cheetah's
             templateengine!
 
-### The app is running at http://ec2-52-24-238-207.us-west-2.compute.amazonaws.com/
+### running at http://ec2-52-24-238-207.us-west-2.compute.amazonaws.com/
